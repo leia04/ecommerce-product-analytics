@@ -1,0 +1,2 @@
+total_users,total_sessions,purchasing_users,purchasing_sessions,total_orders,total_items_sold,total_revenue_usd,average_order_value,session_conversion_rate_pct,user_conversion_rate_pct,revenue_per_session,revenue_per_user,sessions_per_user,product_view_rate_pct,cart_rate_pct,checkout_rate_pct,avg_session_duration_seconds,avg_engagement_seconds
+270154,360129,4419,4848,4466,19530,308830.0,69.15,1.35,1.64,0.86,1.14,1.33,21.39,4.22,3.08,202.91,70.35

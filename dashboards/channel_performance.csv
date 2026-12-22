@@ -1,0 +1,6 @@
+channel,users,sessions,traffic_share_pct,purchasing_users,purchasing_sessions,orders,revenue_usd,revenue_share_pct,session_conversion_rate_pct,user_conversion_rate_pct,average_order_value,revenue_per_session,revenue_per_user,missing_transaction_rate_pct
+Organic Search,101742,134119,37.24,1557,1695,1621,107783.0,34.9,1.26,1.53,66.49,0.8,1.06,13.37
+Direct,64109,85643,23.78,1011,1125,1021,71806.0,23.25,1.31,1.58,70.33,0.84,1.12,17.42
+Other / Unknown,50001,67198,18.66,889,974,904,64218.0,20.79,1.45,1.78,71.04,0.96,1.28,16.02
+Referral,40020,54447,15.12,744,818,715,49469.0,16.02,1.5,1.86,69.19,0.91,1.24,18.93
+Paid Search,14282,18722,5.2,218,236,205,15554.0,5.04,1.26,1.53,75.87,0.83,1.09,16.17

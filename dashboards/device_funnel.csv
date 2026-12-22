@@ -1,0 +1,4 @@
+device_category,total_sessions,view_sessions,cart_sessions,checkout_sessions,shipping_sessions,payment_sessions,purchase_sessions,session_to_view_pct,view_to_cart_pct,cart_to_checkout_pct,checkout_to_shipping_pct,shipping_to_payment_pct,payment_to_purchase_pct,overall_conversion_pct
+desktop,208942,44819,8303,2975,1697,1342,994,21.45,18.53,35.83,57.04,79.08,74.07,0.48
+mobile,143185,30501,5773,2101,1214,967,720,21.3,18.93,36.39,57.78,79.65,74.46,0.5
+tablet,8002,1700,304,111,67,51,36,21.24,17.88,36.51,60.36,76.12,70.59,0.45

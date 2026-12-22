@@ -1,0 +1,6 @@
+channel,total_sessions,traffic_share_pct,view_sessions,cart_sessions,checkout_sessions,shipping_sessions,payment_sessions,purchase_sessions,session_to_view_pct,view_to_cart_pct,cart_to_checkout_pct,checkout_to_shipping_pct,shipping_to_payment_pct,payment_to_purchase_pct,overall_conversion_pct
+Organic Search,122841,34.11,25740,4489,1531,854,662,492,20.95,17.44,34.11,55.78,77.52,74.32,0.4
+Direct,83459,23.17,17678,3337,1199,687,543,394,21.18,18.88,35.93,57.3,79.04,72.56,0.47
+Other / Unknown,74687,20.74,16344,3260,1241,715,573,419,21.88,19.95,38.07,57.61,80.14,73.12,0.56
+Referral,63524,17.64,14090,2761,1042,626,507,387,22.18,19.6,37.74,60.08,80.99,76.33,0.61
+Paid Search,15618,4.34,3168,533,174,96,75,58,20.28,16.82,32.65,55.17,78.13,77.33,0.37
